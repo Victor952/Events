@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Томск. События</title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" href="styles/styles.css"/>
+</head>
+<body>
+<main class="main">
+    <header class="header">
+        <div class="container">
+            <nav class="menu">
+                <ul>
+                    <li>
+                        <a href="#events">Афиша</a>
+                    </li>
+                    <li>
+                        <a href="#order">Записаться</a>
+                    </li>
+                </ul>
+            </nav>
+            <a href="tel:+7971523898989" class="phone">+971 52 389 89 89</a>
+        </div>
+    </header>
+
+    <section class="main-content">
+        <div class="container">
+            <div class="main-info">
+                <h1>Проведите выходной или вечер с удовольствием!</h1>
+                <p>
+                    Кино, театр, концерт, квиз, детское мероприятие, - всё на ваш вкус.
+                </p>
+                <a href="#events" class="button" id="main-action-button">Посмотреть мероприятия</a>
+            </div>
+            <img src="Images/Chekhov.png" alt="main event" class="main-image"/>
+        </div>
+    </section>
+
+    <div class="black-block"></div>
+</main>
+<section class="events" id="events">
+    <div class="container">
+        <h2>Выберите мероприятие</h2>
+        <div class="events-content" id="events-content">
+            <aside class="events-filter">
+                <ul>
+                    <li class="active">Все мероприятия</li>
+                    <li>Концерты</li>
+                    <li>Кино</li>
+                    <li>Театр</li>
+                    <li>Квизы</li>
+                    <li>Для детей</li>
+                </ul>
+            </aside>
+
+            <div class="events-items">
+                <article class="event">
+                    <img src="Images/Ice rink.jpg" alt="event"/>
+                    <div class="events-details">
+                        <h6></h6>
+                        <h4>Открытие ледового катка</h4>
+                        <p>
+                            Для вас море эмоций, хорошее настроение и развлекательная программа
+                            мероприятия 😉
+                            ⛸ Показательные выступления фигуристов и вокальных коллективов
+                            🎁 Розыгрыш коньков и сувениров от парка (регистрация карт парка)
+                            🎤 Выступление диск-жокея
+                            🔊 Ледовая дискотека
+                            В Пункте проката:
+                            • Широкий размерный ряд фигурных и хоккейных коньков 26-46 р.
+                            • А также веселые помощники фигуристов, которые помогут уверенно стоять на льду.
+                            Хватайте друзей и бегом на лёд!
+                        </p>
+                        <div class="event-action">
+                            <ul class="event-data">
+                                <li>Городской сад</li>
+                                <li>6 декабря</li>
+                                <li>В 17:00</li>
+                                <li>Цены:</li>
+                            </ul>
+                            <table class="event-prices">
+                                <thead>
+                                <tr class="Age">
+                                    <th colspan="2">Взрослые</th>
+                                    <th colspan="2">Дети</th>
+                                </tr>
+                                <tr class="event-period">
+                                    <th>1 час</th>
+                                    <th>30 мин</th>
+                                    <th>1 час</th>
+                                    <th>30 мин</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr class="event-price">
+                                    <td>230 руб</td>
+                                    <td>140 руб</td>
+                                    <td>150 руб</td>
+                                    <td>110 руб</td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event">
+                    <img src="Images/Fashion.jpg" alt="event"/>
+                    <div class="events-details">
+                        <h6></h6>
+                        <h4>Особая мода</h4>
+                        <p>
+                            🌟Мода без границ — именно так можно описать шоу‑показ «Особая мода».
+                            Более 30 талантливых дизайнеров из разных уголков России представят
+                            свои уникальные коллекции в шести номинациях.
+                            На подиум выйдут около 40 моделей, среди которых выпускники
+                            единственной в стране Школы моделей с инвалидностью.
+                            ☝️Это не просто показ — это праздник инклюзивности, смелости и красоты.
+                            Приходите и вдохновитесь!
+                        </p>
+                        <div class="event-action">
+                            <ul class="event-data">
+                                <li>БКЗ Томской филармонии (Пл. Ленина, 12А)</li>
+                                <li>5 декабря</li>
+                                <li>В 18:00</li>
+                                <li>Вход свободный</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event">
+                    <img src="Images/Die my love.jpg" alt="Film"/>
+                    <div class="events-details">
+                        <h6>#Кино</h6>
+                        <h4>Умри моя любовь</h4>
+                        <p>
+                            Грейс и Джексон сбегают из Нью-Йорка в горы Монтаны,
+                            чтобы начать жизнь заново — только они и их любовь.
+                            Но страсть постепенно сменяется одержимостью. Их уединённый рай
+                            превращается в кошмар, где любовь и безумие идут рука об руку.
+                        </p>
+                        <div class="event-action">
+                            <ul class="event-data event-cinema">
+                                <li><span>Длительность</span>: 118 мин</li>
+                                <li><span>Режиссёр</span>: Линн Рэмси</li>
+                                <li><span>Актёры</span>: Дженнифер Лоуренс, Роберт Паттинсон, Сисси Спейсек, Ник Нолти,
+                                    Лакит Стэнфилд, Кеннеди Колдервуд, Виктория Колдервуд, Габриель Роз, Клэр Култер,
+                                    Сэйлор Макферсон
+                                </li>
+                                <li><span>Жанр</span>: драма, триллер</li>
+                            </ul>
+                            <table class="event-prices-cinema">
+                                <tbody>
+                                <tr>
+                                    <th></th>
+                                    <th>Киномакс</th>
+                                    <th>Goodwin Cinema</th>
+                                    <th>Kinopolis</th>
+                                </tr>
+                                <tr>
+                                    <th>6 и 7 декабря</th>
+                                    <th>20:50</th>
+                                    <th>23:00</th>
+                                    <th>No</th>
+                                </tr>
+                                <tr class="event-price-cinema">
+                                    <td></td>
+                                    <td>450 руб</td>
+                                    <td>400/450 руб</td>
+                                    <td>No</td>
+                                </tr>
+                                </tbody>
+                            </table>
+                            <a href="#order" class="button white-button">Записаться</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event">
+                    <img src="Images/Astronaut.jpg" alt="Film"/>
+                    <div class="events-details">
+                        <h6>#Кино</h6>
+                        <h4>Астронавт</h4>
+                        <p>
+                            Женщина-астронавт Сэм Уокер возвращается на Землю после первого космического
+                            полёта. Однако на короткое время связь с кораблём пропадает, капсула получает
+                            повреждения, а Сэм обнаруживает на теле синяки и ссадины, и в итоге капсула
+                            приводняется посреди океана. Сэм спасают и помещают на карантин. Она замечает,
+                            что её раны не излечиваются, а рядом с ней происходят необъяснимые события.
+                            Девушка подозревает, что из космоса с ней вернулось нечто внеземное.
+                        </p>
+                        <div class="event-action">
+                            <ul class="event-data event-cinema">
+                                <li><span>Длительность</span>: 90 мин</li>
+                                <li><span>Режиссёр</span>: Джессика Варлей</li>
+                                <li><span>Актёры</span>: Кейт Мара, Лоренс Фишборн, Гэбриэл Луна, Ивана Миличевич</li>
+                                <li><span>Жанр</span>: криминал триллер</li>
+                            </ul>
+                            <table class="event-prices-cinema">
+                                <tbody>
+                                <tr>
+                                    <th></th>
+                                    <th>Киномакс</th>
+                                    <th>Goodwin Cinema</th>
+                                    <th>Kinopolis</th>
+                                </tr>
+                                <tr>
+                                    <th>6 декабря</th>
+                                    <th>No</th>
+                                    <th>12:05</th>
+                                    <th>13:50</th>
+                                </tr>
+                                <tr class="event-price-cinema">
+                                    <td></td>
+                                    <td>No</td>
+                                    <td>900 руб <span>(на двоих)</span></td>
+                                    <td>400/450 руб</td>
+                                <tr>
+                                    <th>7 декабря</th>
+                                    <th>No</th>
+                                    <th>12:15</th>
+                                    <th>13:50</th>
+                                </tr>
+                                <tr class="event-price-cinema">
+                                    <td></td>
+                                    <td>No</td>
+                                    <td>900 руб <span>(на двоих)</span></td>
+                                    <td>400/450 руб</td>
+                                <tr>
+                                </tr>
+                                </tbody>
+                            </table>
+                            <a href="#order" class="button white-button">Записаться</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event">
+                    <img src="Images/Aleksey Glyzin.jpg" alt="Concert"/>
+                    <div class="events-details">
+                        <h6>#Концерты</h6>
+                        <h4>Алексей Глызин</h4>
+                        <p>
+                            Сольный концерт заслуженного артиста России Алексея Глызина с
+                            новой концертной программой c живым звуком. В программе
+                            прозвучат лучшие хиты, среди которых — «Ты не ангел»,
+                            «Зимний сад», «То ли воля, то ли не воля» и новые композиции.
+                        </p>
+                        <div class="event-action">
+                            <ul class="event-data">
+                                <li>Филармония</li>
+                                <li>12 декабря</li>
+                                <li>В 19:00</li>
+                                <li>2199-4199 руб</li>
+                            </ul>
+                            <a href="#order" class="button white-button">Записаться</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event">
+                    <img src="Images/Zveri.jpg" alt="Concert"/>
+                    <div class="events-details">
+                        <h6>Концерты</h6>
+                        <h4>Звери</h4>
+                        <p>
+                            Группе «Звери» - 25 лет. На концерте прозвучат нестареющие
+                            хиты ("Всё, что касается», «Районы-кварталы»,
+                            «До скорой встречи») и недавние синглы. У группы 9
+                            полноформатных альбомов.
+                            Коллектив создал солист Роман Билык или же
+                            Рома Зверь в 2000 году. В 2005-м группа получила премию MTV Россия,
+                            затем стала «Лучшим исполнителем России»
+                            по версии MTV Europe Music Awards. 9 раз «Звери» были
+                            лучшей рок-группой по версии «Муз-ТВ».
+                        </p>
+                        <div class="event-action">
+                            <ul class="event-data">
+                                <li>Дворец зрелищ и спорта</li>
+                                <li>12 и 13 марта</li>
+                                <li>В 19:00</li>
+                                <li>2700-8000 руб</li>
+                            </ul>
+                            <a href="#order" class="button white-button">Записаться</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event">
+                    <img src="Images/Office romance.jpg" alt="Perfomance"/>
+                    <div class="events-details">
+                        <h6>#Театр</h6>
+                        <h4>Служебный роман</h4>
+                        <p>
+                            «Служебный роман» — это не просто та самая знакомая нам история.
+                            Вы окажетесь в атмосфере 70-х, где каждое слово,
+                            каждый взгляд и каждое действие напоминает о прошлом.
+                            Под руководством талантливой команды режиссёров и актёров театр
+                            представит историю с новой
+                            стороны. На сцене оживут узнаваемые образы, и вы
+                            сможете почувствовать ностальгию по тем временам, когда любовь
+                            начиналась с переписки, а офисные коридоры были полны
+                            сюрпризов и неожиданностей.
+                        </p>
+                        <div class="event-action">
+                            <ul class="event-data">
+                                <li>Драматический театр</li>
+                                <li>3 января</li>
+                                <li>В 20:00</li>
+                                <li>1500-2600 руб</li>
+                            </ul>
+                            <a href="#order" class="button white-button">Записаться</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event">
+                    <img src="Images/Kitchen.jpg" alt=Квизы"/>
+                    <div class="events-details">
+                        <h6>#Квизы</h6>
+                        <h4>«Кухонный» квиз</h4>
+                        <p>
+                            Если кухня работает слаженно — получается идеальный результат!
+                            В такой атмосфере вы проведёте время на квизе по сериалу
+                            «Кухня». Главный приз: команда, которая наберёт наибольшее
+                            количество баллов, получает 5 000 рублей на любые позиции в
+                            «Ням кафе».
+                        </p>
+                        <div class="event-action">
+                            <ul class="event-data">
+                                <li>Ням-кафе (Вершинина 46/4)</li>
+                                <li>7 декабря</li>
+                                <li>В 14:00</li>
+                                <li>Регистрация: https://forms.yandex.ru/u/6925cdc8/</li>
+                            </ul>
+                            <a href="#order" class="button white-button">Записаться</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="order" id="order">
+    <div class="container">
+        <img src="Images/I-love-Tomsk.png" alt="Order-event"/>
+        <form>
+            <h3>Запишитесь на мероприятие</h3>
+            <p>
+                Заполните контактные данные, а мы перезвоним вам для обсуждения
+                деталей и подтверждения записи
+            </p>
+            <div class="order-form">
+                <input type="text" placeholder="Мероприятие" id="event"/>
+                <input type="text" placeholder="Ваше имя" id="name"/>
+                <input type="text" placeholder="Ваш телефон" id="phone"/>
+                <button class="button" id="order-action" type="button">Отправить</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="rights">Все права защищены</div>
+    </div>
+</footer>
+<script src="scripts/script.js"></script>
+</body>
+</html>
